@@ -4,6 +4,7 @@
   "short_name": "Douban IMDb",
   "version": "1.4.0",
   "description": "在豆瓣电影页面直接显示 IMDb 评分与投票数，可选显示烂番茄、Metacritic 评分。",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv3hxXFdTEmWO/RGZcQOOYNMC5DvaV/0hRL6u8qdCGxrjFU+ulBNvFXj4vdKSOuh9Ke0/qvqaQkjDo6KR6diHZYBH88Z+Py22CMOzZ/0OwRlf0FqabldilaSrmfMgoLM5lO+ISLh7gKPZjpIOnVknrwLbgfh6u5Gadinx3scxwHevbq/ud2eZrNQRwBGz28O4dG+8f4lEIe/OfZv9mvJISf/LvCOgX1UI92HXjbHWG4CNmM8u4X9WxyfqhniJj0BK635gv+AbBi8GBUhsbB6VVtV5qEOtzNcEcbRGS+C29gq7pivXFy0vDVaJZ+u60Qaft/xaQsIEomOKMPdF7GVQ0wIDAQAB",
   "minimum_chrome_version": "109",
   "icons": {
     "16": "icons/icon16.png",
