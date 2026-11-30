@@ -1,12 +1,12 @@
 /**
  * IMDb 剧集 Top 250 内置快照 —— 由 tools/update-top250.mjs 生成，请勿手改。
  * 页面：https://www.imdb.com/chart/toptv/
- * 生成时间：2026-11-16
- * 数据来源：web.archive.org @ 20261110011041
+ * 生成时间：2026-11-30
+ * 数据来源：web.archive.org @ 20261120150528
  */
 export const TOP250_TV = {
-  "updatedAt": "2026-11-16",
-  "source": "web.archive.org @ 20261110011041",
+  "updatedAt": "2026-11-30",
+  "source": "web.archive.org @ 20261120150528",
   "total": 250,
   "items": [
     {
@@ -227,15 +227,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 37,
-      "id": "tt33043892",
-      "title": "Dexter: Resurrection",
-      "year": 2025
-    },
-    {
-      "rank": 38,
       "id": "tt13675832",
       "title": "As If",
       "year": 2021
+    },
+    {
+      "rank": 38,
+      "id": "tt33043892",
+      "title": "Dexter: Resurrection",
+      "year": 2025
     },
     {
       "rank": 39,
@@ -329,21 +329,21 @@ export const TOP250_TV = {
     },
     {
       "rank": 54,
-      "id": "tt7920978",
-      "title": "Persona",
-      "year": 2018
-    },
-    {
-      "rank": 55,
       "id": "tt0388629",
       "title": "One Piece",
       "year": 1999
     },
     {
-      "rank": 56,
+      "rank": 55,
       "id": "tt2571774",
       "title": "Africa",
       "year": 2013
+    },
+    {
+      "rank": 56,
+      "id": "tt7920978",
+      "title": "Persona",
+      "year": 2018
     },
     {
       "rank": 57,
@@ -371,15 +371,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 61,
-      "id": "tt14986406",
-      "title": "Bleach: Thousand-Year Blood War",
-      "year": 2022
-    },
-    {
-      "rank": 62,
       "id": "tt0472954",
       "title": "It's Always Sunny in Philadelphia",
       "year": 2005
+    },
+    {
+      "rank": 62,
+      "id": "tt14986406",
+      "title": "Bleach: Thousand-Year Blood War",
+      "year": 2022
     },
     {
       "rank": 63,
@@ -413,15 +413,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 68,
-      "id": "tt0264235",
-      "title": "Curb Your Enthusiasm",
-      "year": 2000
-    },
-    {
-      "rank": 69,
       "id": "tt12004706",
       "title": "Panchayat",
       "year": 2020
+    },
+    {
+      "rank": 69,
+      "id": "tt0264235",
+      "title": "Curb Your Enthusiasm",
+      "year": 2000
     },
     {
       "rank": 70,
@@ -515,14 +515,14 @@ export const TOP250_TV = {
     },
     {
       "rank": 85,
-      "id": "tt0121955",
-      "title": "South Park",
+      "id": "tt0318871",
+      "title": "Berserk",
       "year": 1997
     },
     {
       "rank": 86,
-      "id": "tt0318871",
-      "title": "Berserk",
+      "id": "tt0121955",
+      "title": "South Park",
       "year": 1997
     },
     {
@@ -641,39 +641,39 @@ export const TOP250_TV = {
     },
     {
       "rank": 106,
-      "id": "tt38268282",
-      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
-      "year": 2026
-    },
-    {
-      "rank": 107,
       "id": "tt0092455",
       "title": "Star Trek: The Next Generation",
       "year": 1987
     },
     {
-      "rank": 108,
+      "rank": 107,
       "id": "tt0804503",
       "title": "Mad Men",
       "year": 2007
     },
     {
-      "rank": 109,
+      "rank": 108,
       "id": "tt0387764",
       "title": "Peep Show",
       "year": 2003
     },
     {
-      "rank": 110,
+      "rank": 109,
       "id": "tt16026746",
       "title": "X-Men '97",
       "year": 2024
     },
     {
-      "rank": 111,
+      "rank": 110,
       "id": "tt0281491",
       "title": "Still Game",
       "year": 2002
+    },
+    {
+      "rank": 111,
+      "id": "tt38268282",
+      "title": "Steel Ball Run: JoJo's Bizarre Adventure",
+      "year": 2026
     },
     {
       "rank": 112,
@@ -707,15 +707,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 117,
-      "id": "tt0086661",
-      "title": "The Adventures of Sherlock Holmes",
-      "year": 1984
-    },
-    {
-      "rank": 118,
       "id": "tt0994314",
       "title": "Code Geass: Lelouch of the Rebellion",
       "year": 2006
+    },
+    {
+      "rank": 118,
+      "id": "tt0086661",
+      "title": "The Adventures of Sherlock Holmes",
+      "year": 1984
     },
     {
       "rank": 119,
@@ -761,15 +761,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 126,
-      "id": "tt7472896",
-      "title": "Mr Inbetween",
-      "year": 2018
-    },
-    {
-      "rank": 127,
       "id": "tt1305826",
       "title": "Adventure Time",
       "year": 2010
+    },
+    {
+      "rank": 127,
+      "id": "tt7472896",
+      "title": "Mr Inbetween",
+      "year": 2018
     },
     {
       "rank": 128,
@@ -797,15 +797,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 132,
-      "id": "tt14392248",
-      "title": "Aspirants",
-      "year": 2021
-    },
-    {
-      "rank": 133,
       "id": "tt0111958",
       "title": "Father Ted",
       "year": 1995
+    },
+    {
+      "rank": 133,
+      "id": "tt14392248",
+      "title": "Aspirants",
+      "year": 2021
     },
     {
       "rank": 134,
@@ -839,33 +839,33 @@ export const TOP250_TV = {
     },
     {
       "rank": 139,
-      "id": "tt30263074",
-      "title": "Sapne Vs Everyone",
-      "year": 2023
-    },
-    {
-      "rank": 140,
       "id": "tt13991232",
       "title": "1883",
       "year": 2021
     },
     {
-      "rank": 141,
+      "rank": 140,
       "id": "tt0094525",
       "title": "Poirot",
       "year": 1989
     },
     {
+      "rank": 141,
+      "id": "tt30263074",
+      "title": "Sapne Vs Everyone",
+      "year": 2023
+    },
+    {
       "rank": 142,
-      "id": "tt1518542",
-      "title": "Sarabhai V/S Sarabhai",
+      "id": "tt0348914",
+      "title": "Deadwood",
       "year": 2004
     },
     {
       "rank": 143,
-      "id": "tt0348914",
-      "title": "Deadwood",
-      "year": 2004
+      "id": "tt3322312",
+      "title": "Daredevil",
+      "year": 2015
     },
     {
       "rank": 144,
@@ -875,9 +875,9 @@ export const TOP250_TV = {
     },
     {
       "rank": 145,
-      "id": "tt3322312",
-      "title": "Daredevil",
-      "year": 2015
+      "id": "tt1518542",
+      "title": "Sarabhai V/S Sarabhai",
+      "year": 2004
     },
     {
       "rank": 146,
@@ -887,27 +887,27 @@ export const TOP250_TV = {
     },
     {
       "rank": 147,
-      "id": "tt0096639",
-      "title": "Lonesome Dove",
-      "year": 1989
-    },
-    {
-      "rank": 148,
       "id": "tt0096657",
       "title": "Mr. Bean",
       "year": 1990
     },
     {
-      "rank": 149,
-      "id": "tt1733785",
-      "title": "The Bridge",
-      "year": 2011
+      "rank": 148,
+      "id": "tt0096639",
+      "title": "Lonesome Dove",
+      "year": 1989
     },
     {
-      "rank": 150,
+      "rank": 149,
       "id": "tt5290382",
       "title": "Mindhunter",
       "year": 2017
+    },
+    {
+      "rank": 150,
+      "id": "tt1733785",
+      "title": "The Bridge",
+      "year": 2011
     },
     {
       "rank": 151,
@@ -971,21 +971,21 @@ export const TOP250_TV = {
     },
     {
       "rank": 161,
-      "id": "tt27497448",
-      "title": "A Knight of the Seven Kingdoms",
-      "year": 2026
-    },
-    {
-      "rank": 162,
       "id": "tt0080306",
       "title": "Yes Minister",
       "year": 1980
     },
     {
-      "rank": 163,
+      "rank": 162,
       "id": "tt13111040",
       "title": "The Offer",
       "year": 2022
+    },
+    {
+      "rank": 163,
+      "id": "tt27497448",
+      "title": "A Knight of the Seven Kingdoms",
+      "year": 2026
     },
     {
       "rank": 164,
@@ -1007,15 +1007,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 167,
-      "id": "tt0090509",
-      "title": "The Return of Sherlock Holmes",
-      "year": 1986
-    },
-    {
-      "rank": 168,
       "id": "tt2049116",
       "title": "Gomorrah",
       "year": 2014
+    },
+    {
+      "rank": 168,
+      "id": "tt0090509",
+      "title": "The Return of Sherlock Holmes",
+      "year": 1986
     },
     {
       "rank": 169,
@@ -1037,15 +1037,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 172,
-      "id": "tt4299972",
-      "title": "The Jinx: The Life and Deaths of Robert Durst",
-      "year": 2015
-    },
-    {
-      "rank": 173,
       "id": "tt15435876",
       "title": "The Penguin",
       "year": 2024
+    },
+    {
+      "rank": 173,
+      "id": "tt4299972",
+      "title": "The Jinx: The Life and Deaths of Robert Durst",
+      "year": 2015
     },
     {
       "rank": 174,
@@ -1073,15 +1073,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 178,
-      "id": "tt8595766",
-      "title": "Yeh Meri Family",
-      "year": 2018
-    },
-    {
-      "rank": 179,
       "id": "tt9174558",
       "title": "Dopesick",
       "year": 2021
+    },
+    {
+      "rank": 179,
+      "id": "tt8595766",
+      "title": "Yeh Meri Family",
+      "year": 2018
     },
     {
       "rank": 180,
@@ -1109,15 +1109,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 184,
-      "id": "tt4574334",
-      "title": "Stranger Things",
-      "year": 2016
-    },
-    {
-      "rank": 185,
       "id": "tt0053488",
       "title": "The Bugs Bunny Show",
       "year": 1960
+    },
+    {
+      "rank": 185,
+      "id": "tt4574334",
+      "title": "Stranger Things",
+      "year": 2016
     },
     {
       "rank": 186,
@@ -1163,39 +1163,39 @@ export const TOP250_TV = {
     },
     {
       "rank": 193,
-      "id": "tt0275137",
-      "title": "Justice League",
-      "year": 2001
-    },
-    {
-      "rank": 194,
-      "id": "tt0086831",
-      "title": "Yes, Prime Minister",
-      "year": 1986
-    },
-    {
-      "rank": 195,
-      "id": "tt7908628",
-      "title": "What We Do in the Shadows",
-      "year": 2019
-    },
-    {
-      "rank": 196,
-      "id": "tt35495073",
-      "title": "Heated Rivalry",
-      "year": 2025
-    },
-    {
-      "rank": 197,
       "id": "tt10802170",
       "title": "The Rehearsal",
       "year": 2022
     },
     {
-      "rank": 198,
+      "rank": 194,
+      "id": "tt0275137",
+      "title": "Justice League",
+      "year": 2001
+    },
+    {
+      "rank": 195,
+      "id": "tt0086831",
+      "title": "Yes, Prime Minister",
+      "year": 1986
+    },
+    {
+      "rank": 196,
+      "id": "tt7908628",
+      "title": "What We Do in the Shadows",
+      "year": 2019
+    },
+    {
+      "rank": 197,
       "id": "tt0423731",
       "title": "Samurai Champloo",
       "year": 2004
+    },
+    {
+      "rank": 198,
+      "id": "tt0280249",
+      "title": "Dragon Ball",
+      "year": 1995
     },
     {
       "rank": 199,
@@ -1205,27 +1205,27 @@ export const TOP250_TV = {
     },
     {
       "rank": 200,
-      "id": "tt0280249",
-      "title": "Dragon Ball",
-      "year": 1995
+      "id": "tt35495073",
+      "title": "Heated Rivalry",
+      "year": 2025
     },
     {
       "rank": 201,
-      "id": "tt4082744",
-      "title": "Detectorists",
-      "year": 2014
-    },
-    {
-      "rank": 202,
       "id": "tt6763664",
       "title": "The Haunting of Hill House",
       "year": 2018
     },
     {
-      "rank": 203,
+      "rank": 202,
       "id": "tt9335498",
       "title": "Demon Slayer: Kimetsu no Yaiba",
       "year": 2019
+    },
+    {
+      "rank": 203,
+      "id": "tt4082744",
+      "title": "Detectorists",
+      "year": 2014
     },
     {
       "rank": 204,
@@ -1361,15 +1361,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 226,
-      "id": "tt0163507",
-      "title": "Whose Line Is It Anyway?",
-      "year": 1998
-    },
-    {
-      "rank": 227,
       "id": "tt0187664",
       "title": "Spaced",
       "year": 1999
+    },
+    {
+      "rank": 227,
+      "id": "tt0163507",
+      "title": "Whose Line Is It Anyway?",
+      "year": 1998
     },
     {
       "rank": 228,
@@ -1403,39 +1403,39 @@ export const TOP250_TV = {
     },
     {
       "rank": 233,
-      "id": "tt1190634",
-      "title": "The Boys",
-      "year": 2019
-    },
-    {
-      "rank": 234,
       "id": "tt1513168",
       "title": "Through the Wormhole",
       "year": 2010
     },
     {
-      "rank": 235,
-      "id": "tt0075537",
-      "title": "Mind Your Language",
-      "year": 1977
+      "rank": 234,
+      "id": "tt1190634",
+      "title": "The Boys",
+      "year": 2019
     },
     {
-      "rank": 236,
+      "rank": 235,
       "id": "tt7278862",
       "title": "My Brilliant Friend",
       "year": 2018
     },
     {
-      "rank": 237,
-      "id": "tt1492966",
-      "title": "Louie",
-      "year": 2010
+      "rank": 236,
+      "id": "tt0075537",
+      "title": "Mind Your Language",
+      "year": 1977
     },
     {
-      "rank": 238,
+      "rank": 237,
       "id": "tt0290988",
       "title": "Trailer Park Boys",
       "year": 2001
+    },
+    {
+      "rank": 238,
+      "id": "tt1492966",
+      "title": "Louie",
+      "year": 2010
     },
     {
       "rank": 239,
@@ -1445,15 +1445,15 @@ export const TOP250_TV = {
     },
     {
       "rank": 240,
-      "id": "tt0290978",
-      "title": "The Office",
-      "year": 2001
-    },
-    {
-      "rank": 241,
       "id": "tt1877368",
       "title": "The Great British Baking Show",
       "year": 2010
+    },
+    {
+      "rank": 241,
+      "id": "tt0290978",
+      "title": "The Office",
+      "year": 2001
     },
     {
       "rank": 242,
@@ -1493,21 +1493,21 @@ export const TOP250_TV = {
     },
     {
       "rank": 248,
-      "id": "tt2244495",
-      "title": "The Eric Andre Show",
+      "id": "tt2359704",
+      "title": "JoJo's Bizarre Adventure",
       "year": 2012
     },
     {
       "rank": 249,
-      "id": "tt0310455",
-      "title": "Foyle's War",
-      "year": 2002
+      "id": "tt2575988",
+      "title": "Silicon Valley",
+      "year": 2014
     },
     {
       "rank": 250,
-      "id": "tt1983079",
-      "title": "Call the Midwife",
-      "year": 2012
+      "id": "tt0310455",
+      "title": "Foyle's War",
+      "year": 2002
     }
   ]
 };
